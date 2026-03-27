@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Greetings, CS 1205!" << endl;
+    cout << "hiii"  << endl;
     return 0;
 }
